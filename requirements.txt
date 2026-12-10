@@ -1,0 +1,6 @@
+arcticdb>=7.0
+pandas
+numpy
+pyarrow
+yfinance
+pytest
